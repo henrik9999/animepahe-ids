@@ -13,7 +13,7 @@
   "dependencies": {
     "cheerio": "^1.1.2",
     "cloakbrowser": "^0.8.0",
-    "puppeteer-core": "^25.19.0"
+    "puppeteer-core": "^26.1.0"
   },
   "type": "module"
 }
